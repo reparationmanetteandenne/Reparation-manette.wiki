@@ -23,7 +23,7 @@ Welcome to the Reparation-manette wiki!
 
 <header>
   <h1>Réparation Manettes Express</h1>
-  <p>Spécialiste en réparation de manettes PS5, Xbox, Switch à Bruxelles</p>
+  <p>Spécialiste en réparation de manettes PS5, Xbox, Switch à Andenne </p>
 </header>
 
 <section>
