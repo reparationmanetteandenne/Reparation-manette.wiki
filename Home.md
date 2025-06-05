@@ -56,8 +56,8 @@ Welcome to the Reparation-manette wiki!
 
 <section>
   <h2>Informations Pratiques</h2>
-  <p><strong>Adresse :</strong> Rue de Exemple 123, Bruxelles</p>
-  <p><strong>Horaires :</strong> Lundi - Vendredi, 10h00 - 18h00</p>
+  <p><strong>Adresse :</strong> site du bois des dames 37, andenne </p>
+  <p><strong>Horaires :</strong> samedi-dimanche 12h30-18h </p>
   <p><strong>Contact :</strong> <a href="mailto:contact@manettesexpress.be">contact@manettesexpress.be</a></p>
   <p><strong>Livraison :</strong> Non disponible. Service uniquement sur place.</p>
 </section>
