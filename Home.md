@@ -58,7 +58,7 @@ Welcome to the Reparation-manette wiki!
   <h2>Informations Pratiques</h2>
   <p><strong>Adresse :</strong> site du bois des dames 37, andenne </p>
   <p><strong>Horaires :</strong> samedi-dimanche 12h30-18h </p>
-  <p><strong>Contact :</strong> <a href="mailto:contact@manettesexpress.be">contact@manettesexpress.be</a></p>
+  <p><strong>Contact :</strong> <a href="mailto:contact@manettesexpress.be"> enzohebette@hotmail.com </a></p>
   <p><strong>Livraison :</strong> Non disponible. Service uniquement sur place.</p>
 </section>
 
